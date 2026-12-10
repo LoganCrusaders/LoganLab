@@ -1,0 +1,246 @@
+@font-face {
+	font-family: sinkin-sans ;
+	src: url(https://www.fontsquirrel.com/fonts/sinkin-sans);
+}
+
+<link rel="stylesheet" href="styles.css">
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+    line-height: 1.6;
+
+}
+
+/* HEADER */
+
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+/* NAVIGATION BAR */
+
+nav {
+    background-color: #334155;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 16px;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    width: 85%;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* HEADINGS */
+
+h2 {
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* PARAGRAPHS */
+
+p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* HOME PAGE WELCOME SECTION */
+
+.welcome {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.welcome h2 {
+    font-size: 32px;
+}
+
+/* CONTENT CARDS */
+
+.container {
+    display:block;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 50%;
+}
+
+/* IMAGES */
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1e40af;
+    color: white;
+}
+
+/* LISTS */
+
+ul, ol {
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+/* CODE EXAMPLES */
+
+.code-example {
+    background-color: #e2e8f0;
+    padding: 15px;
+    border-left: 5px solid #2563eb;
+    font-family: monospace;
+    margin: 15px 0;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+
+/* IMAGE STYLING */
+
+img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #cccccc;
+    border-radius: 10px;
+}
+
+/* IMAGE HOVER EFFECT */
+
+img:hover {
+    opacity: 0.8;
+}
+
+/* IMAGE CAPTIONS */
+
+.image-caption {
+    text-align: center;
+    font-size: 14px;
+    color: #555555;
+    margin-top: 5px;
+    
+}
+
+/* IMAGE CONTAINER */
+
+.image-container {
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* MOBILE SCREEN SETTINGS */
+
+@media screen and (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .welcome {
+        padding: 30px;
+    }
+
+}
